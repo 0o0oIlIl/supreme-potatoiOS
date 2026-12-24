@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09090d">
+<title>CART3R iOS SIM 2.0</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="CART3R home"><span class="brand-icon">C</span><span>CART3R <b>iOS SIM</b><small>ULTIMATE EDITION · 2.0</small></span></a>
+  <div class="top-actions"><span class="online"><i></i> SIMULATION ONLINE</span><button class="icon-btn" id="controlBtn" title="Control Center">☷</button><button class="icon-btn" id="notifyBtn" title="Notifications">♧</button><button class="icon-btn" id="fullBtn" title="Fullscreen">⛶</button></div>
+</header>
+<main class="shell">
+  <section class="intro">
+    <div class="eyebrow">BROWSER-BASED DEVICE EXPERIENCE / BUILD 020</div>
+    <h1>More than a<br><em>simulation.</em></h1>
+    <p>A complete iOS-inspired playground with a package manager concept, multitasking, Control Center, customization and interactive system apps.</p>
+    <div class="safety-note"><span>ⓘ</span><p><b>Safe simulation:</b> this website does not boot iOS or the iDroid kernel, jailbreak your device, install native packages, access private files, or change iPad security settings.</p></div>
+    <div class="quick-actions"><button data-launch="sileo" class="primary">Open Sileo UI ↗</button><button data-launch="control">Control Center ↗</button><button data-launch="switcher">App Switcher ↗</button></div>
+    <div class="specs"><div><b>6</b><span>SIMULATED APPS</span></div><div><b>4</b><span>CORE PANELS</span></div><div><b>100%</b><span>LOCAL FRONTEND</span></div></div>
+  </section>
+
+  <section class="device-area">
+    <div class="device">
+      <div class="screen" id="screen">
+        <div class="wallpaper" id="wallpaper"></div>
+        <div class="statusbar"><span id="clock">9:41</span><span class="status-right">●●● ᯤ ▰</span></div>
+        <div class="home-screen" id="homeScreen">
+          <div class="home-date" id="date">WEDNESDAY, DECEMBER 24</div>
+          <div class="home-clock" id="bigClock">9:41</div>
+          <div class="home-subtitle">CART3R DEVICE EXPERIENCE</div>
+          <div class="widget-row">
+            <div class="widget weather"><span>WEATHER · DEMO</span><strong>☀ 22°</strong><small>Clear skies</small></div>
+            <div class="widget device-widget"><span>DEVICE STATUS</span><strong>Ready</strong><small>Browser simulation</small></div>
+          </div>
+          <div class="app-grid">
+            <button class="app-launch" data-launch="sileo"><i class="app-icon sileo-icon">S</i><small>Sileo</small></button>
+            <button class="app-launch" data-launch="jailbreak"><i class="app-icon jb-icon">✳</i><small>Jailbreak</small></button>
+            <button class="app-launch" data-launch="settings"><i class="app-icon settings-icon">⚙</i><small>Settings</small></button>
+            <button class="app-launch" data-launch="files"><i class="app-icon files-icon">▰</i><small>Files</small></button>
+            <button class="app-launch" data-launch="terminal"><i class="app-icon terminal-icon">⌘</i><small>Terminal</small></button>
+            <button class="app-launch" data-launch="store"><i class="app-icon store-icon">A</i><small>App Store</small></button>
+            <button class="app-launch" data-launch="photos"><i class="app-icon photos-icon">✿</i><small>Photos</small></button>
+            <button class="app-launch" data-launch="about"><i class="app-icon about-icon">C</i><small>About</small></button>
+          </div>
+          <div class="dock">
+            <button data-launch="sileo"><i class="app-icon sileo-icon">S</i></button>
+            <button data-launch="settings"><i class="app-icon settings-icon">⚙</i></button>
+            <button data-launch="files"><i class="app-icon files-icon">▰</i></button>
+            <button data-launch="terminal"><i class="app-icon terminal-icon">⌘</i></button>
+          </div>
+        </div>
+
+        <section class="app-view" id="appView" hidden>
+          <header class="appbar"><button id="appHome">‹ Home</button><b id="appName">App</b><button id="appClose">×</button></header>
+          <div class="app-content" id="appContent"></div>
+        </section>
+
+        <section class="overlay-panel control-panel" id="controlPanel" hidden>
+          <div class="panel-heading"><div><span class="eyebrow">SYSTEM CONTROLS</span><h2>Control Center</h2></div><button class="panel-close" data-dismiss="controlPanel">×</button></div>
+          <div class="control-grid">
+            <button class="control-tile active" data-toggle="airplane"><span>✈</span><b>Airplane</b><small>Demo toggle</small></button>
+            <button class="control-tile" data-toggle="wifi"><span>ᯤ</span><b>Wi-Fi</b><small>Demo toggle</small></button>
+            <button class="control-tile active" data-toggle="bluetooth"><span>ᛒ</span><b>Bluetooth</b><small>Demo toggle</small></button>
+            <button class="control-tile" data-toggle="focus"><span>☾</span><b>Focus</b><small>Demo toggle</small></button>
+          </div>
+          <div class="slider-card"><label for="brightness">Brightness <output id="brightnessOut">80%</output></label><input id="brightness" type="range" min="20" max="100" value="80"></div>
+          <div class="slider-card"><label for="volume">Volume <output id="volumeOut">55%</output></label><input id="volume" type="range" min="0" max="100" value="55"></div>
+          <p class="fineprint">These controls change only this page's visual simulation.</p>
+        </section>
+
+        <section class="overlay-panel notification-panel" id="notificationPanel" hidden>
+          <div class="panel-heading"><div><span class="eyebrow">RECENT ACTIVITY</span><h2>Notifications</h2></div><button class="panel-close" data-dismiss="notificationPanel">×</button></div>
+          <div class="notification"><span class="notif-icon">C</span><div><b>Welcome to CART3R SIM 2.0</b><p>Your browser-based simulator is ready to explore.</p><small>Just now</small></div></div>
+          <div class="notification"><span class="notif-icon teal">S</span><div><b>Sileo demo catalog</b><p>Explore fictional packages in the package manager interface.</p><small>1 minute ago</small></div></div>
+          <button class="secondary wide" id="clearNotifications">Clear notifications</button>
+        </section>
+
+        <section class="overlay-panel switcher-panel" id="switcherPanel" hidden>
+          <div class="panel-heading"><div><span class="eyebrow">MULTITASKING</span><h2>App Switcher</h2></div><button class="panel-close" data-dismiss="switcherPanel">×</button></div>
+          <div class="switcher-grid" id="switcherGrid"></div>
+          <p class="fineprint">Choose an app card to open it. Cards represent simulated browser panels.</p>
+        </section>
+        <div class="home-indicator" id="homeIndicator" title="Return Home"></div>
+      </div>
+    </div>
+    <div class="device-caption"><span><i></i> INTERACTIVE PREVIEW</span><span>TOUCH / CLICK ENABLED</span></div>
+    <div class="device-tools"><button data-launch="switcher">▣ App Switcher</button><button data-launch="control">☷ Control Center</button><button data-launch="notifications">♧ Notifications</button></div>
+  </section>
+</main>
+<footer><span>© CART3R PROJECT · 2.0.0</span><span>STATIC WEB APP · NO KERNEL · NO ROOT ACCESS</span></footer>
+</body></html>
